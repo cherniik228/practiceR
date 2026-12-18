@@ -25,11 +25,11 @@
         <!-- ===== Сверху слева: окно для своего фото ===== -->
         <Border Grid.Row="0" Grid.Column="0" x:Name="PhotoBox"
                 Width="150" Height="150" HorizontalAlignment="Left"
-                BorderBrush="Black" BorderThickness="2" CornerRadius="8"
+                BorderBrush="Black" BorderThickness="2" CornerRadius="8" ClipToBounds="True"
                 Background="#F2F2F2" Cursor="Hand" MouseLeftButtonUp="PhotoBox_Click"
                 ToolTip="Нажмите, чтобы установить своё фото">
             <Grid>
-                <Image x:Name="PhotoImage" Stretch="UniformToClip"/>
+                <Image x:Name="PhotoImage" Stretch="UniformToFill"/>
                 <TextBlock x:Name="PhotoHint" Text="Ваше фото&#10;(нажмите)"
                            Foreground="Gray" FontSize="14"
                            HorizontalAlignment="Center" VerticalAlignment="Center"
