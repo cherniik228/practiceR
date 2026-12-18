@@ -148,6 +148,10 @@ namespace практикаР
         /// <summary>Ячейка появляется снизу и поднимается вверх.</summary>
         private static void AnimateOneCell(Border cell, int index)
         {
+            // защита от повторного запуска анимации для уже анимированной ячейки
+            if (cell.Tag is string tag && tag == "animated") return;
+            cell.Tag = "animated";
+
             cell.RenderTransformOrigin = new Point(0.5, 0.5);
             var move = new TranslateTransform(0, 300);
             cell.RenderTransform = move;
