@@ -40,7 +40,7 @@
                 <Border Width="140" Height="140" CornerRadius="70"
                         BorderBrush="#FFD766" BorderThickness="3" ClipToBounds="True"
                         Background="#1B2E6E">
-                    <Image x:Name="NetanyahuImage" Stretch="UniformToClip"/>
+                    <Image x:Name="NetanyahuImage" Stretch="UniformToFill"/>
                 </Border>
                 <TextBlock Text="Бенджамин Нетаньяху" FontSize="18" FontWeight="Bold"
                            HorizontalAlignment="Center" Margin="0,8,0,4"/>
@@ -71,7 +71,7 @@
                                     <Border Grid.Column="0" Width="66" Height="66" CornerRadius="33"
                                             ClipToBounds="True" Background="#0B1D5A"
                                             VerticalAlignment="Center">
-                                        <Image Source="{Binding Photo}" Stretch="UniformToClip"/>
+                                        <Image Source="{Binding Photo}" Stretch="UniformToFill"/>
                                     </Border>
 
                                     <Grid Grid.Column="1" Margin="12,0,0,0">
